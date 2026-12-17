@@ -1,0 +1,22 @@
+HAKIMI CREDIT CARD — DEPLOYMENT PREPARATION
+
+This folder contains the current starter project plus basic Vercel SPA routing configuration.
+It is NOT a completed production admin panel.
+
+Included:
+- React + TypeScript + Vite source
+- src/style.css
+- Supabase client setup
+- Supabase SQL migrations
+- Consent Edge Function
+- package.json and TypeScript/Vite configuration
+- .env.example
+- Vercel SPA rewrite config
+
+Not completed:
+- Customers, Cards, Transactions, Renewals, Companies, Banks, Expenses, Settlements and Settings screens are not fully implemented; several are placeholders.
+- Consent screen still needs to be updated to the final short declaration and A4 print layout requested by the owner.
+- Production security review, migration testing, backup setup and end-to-end tests are not complete.
+- A successful production build has not been verified in this environment.
+
+Do NOT deploy this as the final live system yet. If deployed for a preview, do not enter real customer/card/identity data.
